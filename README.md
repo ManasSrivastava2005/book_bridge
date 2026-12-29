@@ -1,556 +1,224 @@
 # 📚 Book Bridge
 
+### Discover books. Build better reading habits. Learn together.
 
+**Book Bridge** is a full stack digital library platform that brings book discovery, borrowing, study tools, and academic collaboration together in one place.
 
-### Smart Digital Library Management Platform
+<p align="center">
+  <a href="https://github.com/ManasSrivastava2005/book_bridge">View repository</a>
+  ·
+  <a href="http://127.0.0.1:8000/docs">Explore the API</a>
+</p>
 
+---
 
+## ✨ What you can do
 
-Book Bridge is a full-stack digital library management platform designed to make library operations, book discovery, borrowing, learning resources and academic collaboration easier through a unified web application.
+| 📖 Find and read | 🎓 Study and create | 🤝 Connect and contribute |
+|---|---|---|
+| Explore book management and discovery features, track reading activity, and use reader tools. | Access digital resources, notes, question banks, quizzes, syllabus uploads, academic tasks, and exam modules. | Join study rooms, message members, share reviews, earn badges and XP, and take part in leaderboards. |
 
+### Platform features
 
+- **Accounts and profiles** — registration, login, and profile management.
+- **Borrowing and reservations** — manage borrowing records and reserve books.
+- **Reviews and notifications** — share book reviews and receive notifications.
+- **Digital learning resources** — organize notes, resources, and question banks.
+- **Reading activity** — record reading sessions and daily progress.
+- **AI summaries** — summarize books with local model support.
+- **QR scanning** — scan QR codes in the app.
 
-## ✨ Features
+> Feature availability can depend on a user’s role and the application configuration.
 
+## 🧰 Built with
 
-
-Based on the registered application modules:
-
-
-
-\- \*\*Authentication:\*\* User registration, login and profile management.
-
-\- \*\*Book Management:\*\* Book-related management and discovery APIs.
-
-\- \*\*Borrowing \& Reservations:\*\* Borrowing records and reservation management.
-
-\- \*\*Reviews \& Notifications:\*\* Book reviews and notification services.
-
-\- \*\*Digital Resources:\*\* Digital learning resources, notes and question banks.
-
-\- \*\*Reader:\*\* Reading-related functionality and reader state management.
-
-\- \*\*Study Rooms:\*\* Study rooms, members and messaging.
-
-\- \*\*Learning \& Academic Tools:\*\* Curriculum, quizzes, syllabus uploads, academic tasks and student exam modules.
-
-\- \*\*Reading Activity:\*\* Reading sessions, daily reading records and activity tracking.
-
-\- \*\*Contributions \& Gamification:\*\* Contributions, badges, XP transactions and leaderboard functionality.
-
-\- \*\*AI \& Summarization:\*\* Book summarization services with local model support.
-
-\- \*\*QR Scanner:\*\* QR-code scanning functionality.
-
-
-
-\*The availability of individual features depends on the user's role and application configuration.\*
-
-
-
-## 🛠️ Technology Stack
-
-
-
-| Category | Technologies |
-
+| Area | Technology |
 |---|---|
-
 | Frontend | React 18, Vite 6, TypeScript |
-
 | Styling | Tailwind CSS 3, PostCSS |
-
-| Backend | Python 3.14, FastAPI |
-
-| API Server | Uvicorn |
-
-| Database | PostgreSQL 18 |
-
-| ORM | SQLAlchemy |
-
+| Backend | Python 3.14, FastAPI, Uvicorn |
+| Database | PostgreSQL 18, SQLAlchemy |
 | Authentication | JWT, bcrypt |
+| Frontend routing and requests | React Router, Axios |
+| Machine learning | PyTorch (CPU), Transformers |
+| AI configuration | Google GenAI SDK, OpenAI SDK dependencies |
+| Version control | Git, GitHub |
 
-| Frontend Routing | React Router |
+## 🚀 Get started
 
-| HTTP Client | Axios |
+### Prerequisites
 
-| Machine Learning | PyTorch (CPU), Transformers |
+Install **Python 3.14**, **Node.js and npm**, **PostgreSQL**, and **Git**.
 
-| AI / Summarization | Google GenAI SDK, OpenAI SDK dependencies |
-
-| Version Control | Git \& GitHub |
-
-
-
-## 📂 Project Structure
-
-
-
-```text
-
-book\_bridge/
-
-│
-
-├── app/
-
-│   ├── ml/
-
-│   ├── models/
-
-│   ├── routers/
-
-│   ├── schemas/
-
-│   ├── services/
-
-│   ├── config.py
-
-│   ├── database.py
-
-│   ├── dependencies.py
-
-│   └── main.py
-
-│
-
-├── frontend/
-
-│   ├── public/
-
-│   ├── scripts/
-
-│   ├── src/
-
-│   ├── package.json
-
-│   └── vite.config.ts
-
-│
-
-├── uploads/
-
-├── requirements.txt
-
-├── requirements-ml.txt
-
-├── requirements-dev.txt
-
-├── .env.example
-
-├── .gitignore
-
-└── README.md
-
-```
-
-
-
-## ⚙️ Installation and Setup
-
-
-
-### 1. Prerequisites
-
-
-
-Install the following:
-
-
-
-\- Python 3.14
-
-\- Node.js and npm
-
-\- PostgreSQL
-
-\- Git
-
-
-
-### 2. Clone the Repository
-
-
+### 1. Clone the project
 
 ```bash
-
-git clone https://github.com/ManasSrivastava2005/book\_bridge.git
-
-
-
-cd book\_bridge
-
+git clone https://github.com/ManasSrivastava2005/book_bridge.git
+cd book_bridge
 ```
 
+### 2. Set up the backend
 
-
-### 3. Backend Setup
-
-
-
-Create a Python virtual environment:
-
-
+Create and activate a virtual environment:
 
 ```bash
-
 py -3.14 -m venv .venv
-
+.venv\Scripts\activate
 ```
 
-
-
-Activate it on Windows:
-
-
-
-```cmd
-
-.venv\\Scripts\\activate
-
-```
-
-
-
-Upgrade pip:
-
-
+Install the backend packages:
 
 ```bash
-
 python -m pip install --upgrade pip
-
-```
-
-
-
-Install backend dependencies:
-
-
-
-```bash
-
 python -m pip install -r requirements.txt
-
 ```
 
-
-
-Install the QR-code dependency if it is not already included:
-
-
+If the QR-code package is not already installed, add it with:
 
 ```bash
-
-python -m pip install "qrcode\[pil]"
-
+python -m pip install "qrcode[pil]"
 ```
 
+### 3. Configure PostgreSQL
 
-
-### 4. Database Configuration
-
-
-
-Install and start PostgreSQL.
-
-
-
-Create a database named:
-
-
+Start PostgreSQL and create the project database:
 
 ```sql
-
-CREATE DATABASE book\_bridge;
-
+CREATE DATABASE book_bridge;
 ```
 
-
-
-Copy the example environment file:
-
-
+Copy the example environment file and update the database connection in `.env`:
 
 ```cmd
-
 copy .env.example .env
-
 ```
-
-
-
-Open `.env` and configure your database connection:
-
-
 
 ```env
-
-DATABASE\_URL=postgresql+psycopg2://postgres:YOUR\_PASSWORD@localhost:5432/book\_bridge
-
+DATABASE_URL=postgresql+psycopg2://postgres:YOUR_PASSWORD@localhost:5432/book_bridge
 ```
 
+Replace `YOUR_PASSWORD` with your PostgreSQL password. Set any other values required by `.env.example`. Keep `.env` private and never commit real credentials or secret keys.
 
+The application registers its SQLAlchemy models and creates missing tables when it starts.
 
-Replace `YOUR\_PASSWORD` with your PostgreSQL password.
+### 4. Start the backend
 
-
-
-Configure the other environment variables according to `.env.example`.
-
-
-
-\*\*Important:\*\* Never commit your actual `.env` file or expose database credentials and secret keys.
-
-
-
-The application registers its SQLAlchemy models and creates missing tables during startup.
-
-
-
-### 5. Start the Backend
-
-
-
-From the project root, with the virtual environment activated:
-
-
+From the project root, with the virtual environment active:
 
 ```bash
-
 python -m uvicorn app.main:app --reload
-
 ```
 
+The API is available at **http://127.0.0.1:8000**.
 
+### 5. Start the frontend
 
-The backend runs at:
-
-
-
-```text
-
-http://127.0.0.1:8000
-
-```
-
-
-
-### 6. Frontend Setup
-
-
-
-Open another terminal:
-
-
+In a second terminal:
 
 ```cmd
-
 cd frontend
-
-```
-
-
-
-Install the locked frontend dependencies:
-
-
-
-```bash
-
 npm ci
-
-```
-
-
-
-Start the development server:
-
-
-
-```bash
-
 npm run dev
-
 ```
 
+The frontend is available at **http://localhost:5173**.
 
+## 🔌 API and developer links
 
-The frontend runs at:
-
-
-
-```text
-
-http://localhost:5173
-
-```
-
-
-
-## 🌐 API Documentation
-
-
-
-FastAPI automatically provides interactive API documentation.
-
-
-
-| Resource | URL |
-
+| Resource | Address |
 |---|---|
+| API homepage | [http://127.0.0.1:8000/](http://127.0.0.1:8000/) |
+| Health check | [http://127.0.0.1:8000/health](http://127.0.0.1:8000/health) |
+| Interactive API docs | [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) |
+| OpenAPI schema | [http://127.0.0.1:8000/openapi.json](http://127.0.0.1:8000/openapi.json) |
+| GitHub repository | [ManasSrivastava2005/book_bridge](https://github.com/ManasSrivastava2005/book_bridge) |
 
-| API Homepage | http://127.0.0.1:8000/ |
+## ⚙️ Configuration
 
-| Health Check | http://127.0.0.1:8000/health |
-
-| Swagger UI | http://127.0.0.1:8000/docs |
-
-| OpenAPI Schema | http://127.0.0.1:8000/openapi.json |
-
-
-
-## 🔐 Environment Variables
-
-
-
-The project uses a `.env` file for local configuration.
-
-
-
-Important variables include:
-
-
+Book Bridge reads local settings from `.env`. Common variables include:
 
 | Variable | Purpose |
-
 |---|---|
+| `DATABASE_URL` | PostgreSQL connection string |
+| `JWT_SECRET_KEY` | JWT signing secret |
+| `JWT_EXPIRY_MINUTES` | Token lifetime |
+| `OPENAI_API_KEY` | Retained cloud API configuration |
+| `GEMINI_API_KEY` | Retained cloud API configuration |
+| `LOCAL_SUMMARY_MODEL_NAME` | Local summarization model name |
+| `LOCAL_SUMMARY_THREADS` | Number of local summarization threads |
+| `CORS_ORIGINS` | Allowed frontend origins |
 
-| `DATABASE\_URL` | PostgreSQL connection |
+See `.env.example` for the complete list.
 
-| `JWT\_SECRET\_KEY` | JWT signing secret |
+## 🧠 Local book summaries
 
-| `JWT\_EXPIRY\_MINUTES` | Token expiry |
-
-| `OPENAI\_API\_KEY` | Retained cloud API configuration |
-
-| `GEMINI\_API\_KEY` | Retained cloud API configuration |
-
-| `LOCAL\_SUMMARY\_MODEL\_NAME` | Local summarization model |
-
-| `LOCAL\_SUMMARY\_THREADS` | Local summarization threads |
-
-| `CORS\_ORIGINS` | Allowed frontend origins |
-
-
-
-Refer to `.env.example` for the complete configuration.
-
-
-
-## 🧠 Local AI Summarization
-
-
-
-The project configuration specifies:
-
-
+The configured local summarization model uses Hugging Face Transformers with CPU based PyTorch:
 
 ```env
-
-LOCAL\_SUMMARY\_MODEL\_NAME=google/flan-t5-base
-
-LOCAL\_SUMMARY\_THREADS=4
-
+LOCAL_SUMMARY_MODEL_NAME=google/flan-t5-base
+LOCAL_SUMMARY_THREADS=4
 ```
 
+The model may download the first time the summarization feature is used.
 
+## 🛠️ Useful commands
 
-The local summarization configuration uses Hugging Face Transformers and CPU-based PyTorch.
-
-
-
-The model may need to be downloaded the first time the summarization feature is used.
-
-
-
-## 🧪 Development
-
-
-
-Useful frontend commands:
-
-
+Run these from the `frontend` directory:
 
 ```bash
-
 npm run dev
-
 npm run build
-
 npm run preview
-
 ```
 
-
-
-Useful backend command:
-
-
+Run the backend from the project root:
 
 ```bash
-
 python -m uvicorn app.main:app --reload
-
 ```
 
+## 🗂️ Project layout
 
+```text
+book_bridge/
+├── app/
+│   ├── ml/
+│   ├── models/
+│   ├── routers/
+│   ├── schemas/
+│   ├── services/
+│   ├── config.py
+│   ├── database.py
+│   ├── dependencies.py
+│   └── main.py
+├── frontend/
+│   ├── public/
+│   ├── scripts/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.ts
+├── uploads/
+├── requirements.txt
+├── requirements-ml.txt
+├── requirements-dev.txt
+├── .env.example
+└── README.md
+```
 
-## 🔒 Security Notes
+## 🔐 Security reminders
 
-
-
-\- Keep `.env` private.
-
-\- Never upload API keys, passwords or JWT secrets to GitHub.
-
-\- Use strong and unique credentials.
-
-\- Configure CORS appropriately before production deployment.
-
-\- Review authentication and authorization before exposing the application publicly.
-
-
+- Keep `.env` private.
+- Never commit API keys, passwords, or JWT secrets.
+- Use strong, unique credentials.
+- Configure CORS for your deployment environment.
+- Review authentication and authorization before making the app public.
 
 ## 👨‍💻 Developer
 
+**Manas Srivastava**  
+B.Tech, Computer Science and Engineering · Cloud Computing & Automation  
+[GitHub profile](https://github.com/ManasSrivastava2005)
 
+---
 
-\*\*Manas Srivastava\*\*
-
-
-
-B.Tech Computer Science and Engineering  
-
-Cloud Computing \& Automation
-
-
-
-GitHub: \[@ManasSrivastava2005](https://github.com/ManasSrivastava2005)
-
-
-
-## 📌 Repository
-
-
-
-\[Book Bridge – GitHub Repository](https://github.com/ManasSrivastava2005/book\_bridge)
-
-
-
-\---
-
-
-
-\*Built to make digital libraries smarter, learning more accessible, and academic collaboration easier.\* 🚀
-
+*Built to make digital libraries smarter, learning more accessible, and academic collaboration easier.* 🚀
